@@ -4,7 +4,9 @@
 
 This repository (`main`) unifies the entire **team whynot** codebase for the **Unitree G1 + Dex3** humanoid sorting challenge (`cube`, `cylinder`, `prism` into `left`, `center`, `right` bins, including shape-sorter cutout lids): both the **`aaltonomous/brain/`** perception and local LLM instruction-grounding stack (with reproducible [`benchmarks/`](benchmarks/)) and the full CPU-only Docker submission policy (**`aaltonomous/baselines/classical/`**, `docker.io/priyamb/aaltonomous-policy:v3`, digest `sha256:f4e9f112325342e5a865a28194d0a02290bb0a18de7a8c0406591dc80c4f60bb`).
 
-> **Architecture & team split:** Within our four-person Junction 2026 team, **`aaltonomous/brain/`** implements **local LLM (`gemma3:4b`) instruction parsing, camera-scene verification & clarification, RGB tabletop colour/instance segmentation, synthetic-to-real 3D shape classification (`shapes.onnx`), and shape-sorter lid/hole localization**. In the final submission container (`docker/team.Dockerfile`), teammates integrated **`colors.find_objects`, `shapes.onnx`, and `lid.find_lid` fused with 3D RGB-D geometry**, Pinocchio IK (`planner.py`, `kinematics.py`), URDF convex-hull self-collision checks (`team_safety.py`), and closed-loop pick/place feedback (`policy.py`), while switching instruction parsing to a deterministic zero-latency regex parser (`rules_parser.py`) to guarantee headless execution under the 30 Hz sim/real-robot constraints.
+> **Real-robot finals result & why `v3` dropped the in-container LLM:**
+> - **Live Unitree G1 execution under shifted geometry:** `aaltonomous-policy:v3` ran **live on the physical Unitree G1 humanoid at the Junction 2026 finals**, picking up tabletop objects and placing them into the target boxes **even when physical table and box measurements changed during the run**. Rather than trusting static coordinates, `perception.py` re-measures the bin row's front edge from head RGB-D depth at the start of each episode, fuses `colors.find_objects`, `shapes.onnx`, and `lid.find_lid` with 3D depth geometry, compensates for measured real-robot arm sag, and verifies picks/places via head-camera + finger-contact feedback (`policy.py`).
+> - **`sim v1` (LLM) → `v3` (`rules_parser.py`) trade-off:** Within our four-person team, **`aaltonomous/brain/`** built the local LLM (`gemma3:4b`) instruction parser, camera-scene verification/clarification loop, tabletop segmentation, `shapes.onnx`, and lid detector. In early `v1` container tests with the LLM bundled inside Docker, the image ballooned to **`~3–4 GB`** and multi-second LLM inference delayed execution long enough that the robot sat idle/stalled instead of acting. For `v2`/`v3`, we replaced in-container LLM calls with a zero-latency deterministic parser (`rules_parser.py`, `< 1 ms`), shrinking the submission image to **`~1.5 GB` (CPU-only)** while keeping the full `aaltonomous/brain/` local-LLM + camera-grounding stack in the repo for interactive use and evaluation.
 
 ---
 
@@ -118,31 +120,80 @@ Evaluated live across **85 cases in 5 tiers** ([`benchmarks/llm_cases.json`](ben
 
 ---
 
-## Quickstart & Reproducing Benchmarks
+## Setup & Running the Project
+
+Choose the setup track matching what you want to run:
+
+### Track A — Vision, Local LLM & Reproducible Benchmarks (`Windows / macOS / Linux`, CPU-only)
+
+Runs `aaltonomous/brain/` (colour/instance detection, `shapes.onnx`, lid pose estimation, tracker, and local `gemma3:4b` instruction grounding) plus the full [`benchmarks/`](benchmarks/) suite out of the box.
 
 ```bash
-# 1. Pull local model via Ollama
+# 1. Create a virtual environment & install core dependencies (NumPy, OpenCV, SciPy, PyYAML)
+python -m venv .venv
+# Windows (PowerShell):
+.venv\Scripts\python -m pip install -r requirements.txt
+# Linux / macOS:
+# .venv/bin/python -m pip install -r requirements.txt
+
+# 2. (Optional) Install Ollama and pull gemma3:4b for live LLM instruction parsing & chat
 ollama pull gemma3:4b
 
-# 2. Install runtime dependencies (OpenCV, NumPy, SciPy, PyYAML)
-python -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
+# 3. Run unit tests (offline tests run without Ollama; live LLM tests auto-skip if Ollama is offline)
+.venv\Scripts\python -m unittest aaltonomous.brain.test_colors aaltonomous.brain.test_shapes aaltonomous.brain.test_lid aaltonomous.brain.test_locate aaltonomous.brain.test_track aaltonomous.brain.test_drop aaltonomous.brain.test_instruction
 
-# 3. Run original module unit & live tests
-.venv\Scripts\python -m unittest aaltonomous.brain.test_colors aaltonomous.brain.test_shapes aaltonomous.brain.test_lid aaltonomous.brain.test_locate aaltonomous.brain.test_track aaltonomous.brain.test_drop
-.venv\Scripts\python -m unittest aaltonomous.brain.test_instruction
+# 4. Reproduce evaluation benchmarks -> benchmarks/results.json
+.venv\Scripts\python -m benchmarks.run_all --skip-llm   # offline vision + lid + tracker only
+.venv\Scripts\python -m benchmarks.run_all              # full suite including live 85-case LLM eval
 
-# 4. Reproduce the full benchmark suite -> benchmarks/results.json
-.venv\Scripts\python -m benchmarks.run_all            # vision + lid/track + live 85-case LLM
-.venv\Scripts\python -m benchmarks.run_all --skip-llm # offline vision + lid/track only
-
-# 5. Interactive terminal chat (supports `image <path>` to ground instructions against a camera frame)
+# 5. Interactive terminal instruction chat (type `image <path>` to ground rules against a camera photo)
 .venv\Scripts\python -m aaltonomous.brain.chat
 
-# 6. Submission Docker image & simulator evaluation (build context = repo root with app/ layout)
+# 6. (Optional) Re-render synthetic STL training data & retrain shapes.onnx (requires PyTorch)
+.venv\Scripts\python -m pip install -r requirements-train.txt
+.venv\Scripts\python -m aaltonomous.brain.shapes train
+```
+
+### Track B — Classical Robot Policy, IK Planner & Mock World (`Linux / WSL2 / Conda`, no Isaac Sim needed)
+
+Runs the full `aaltonomous/baselines/classical/` state machine, Pinocchio FK/IK planner, URDF convex-hull self-collision checker (`team_safety.py`), rendered mock world, and WebSocket policy server locally without needing a physical G1 or Isaac Sim.
+
+```bash
+# 1. Create a Linux / WSL2 Python 3.10+ (or Conda) environment with Pinocchio & WebSocket deps
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt msgpack "websockets>=12" pin==3.3.1
+
+# 2. Fetch the Unitree G1 URDF & collision meshes expected at third_party/xr_teleoperate/assets/g1/
+git clone --depth 1 https://github.com/unitreerobotics/xr_teleoperate.git third_party/xr_teleoperate
+
+# 3. Run the policy in the rendered offline mock world (or --dry-run for detections + IK plans only)
+python -m aaltonomous.baselines.classical.run --backend mock --seed 3
+python -m aaltonomous.baselines.classical.run --backend mock --dry-run
+python -m unittest aaltonomous/baselines/classical/test_classical.py
+
+# 4. Start the submission WebSocket policy server (:8000) & verify >= 27 Hz command-rate compliance
+python -m aaltonomous.baselines.classical.policy_server &
+python -m aaltonomous.deploy.replay --synthetic 100 --policy ws://localhost:8000
+```
+
+### Track C — Submission Docker Image & Isaac Sim Harness (`docker/team.Dockerfile`)
+
+Builds or runs the competition submission container (`aaltonomous-policy:v3`, CPU-only, `~1.5 GB`). Note that [`docker/team.Dockerfile`](docker/team.Dockerfile) expects `aaltonomous/` and `third_party/xr_teleoperate/assets/g1/` staged inside an `app/` directory in the build context:
+
+```bash
+# 1. Stage the app/ build context (after cloning third_party/xr_teleoperate as in Track B Step 2)
+mkdir -p app/third_party/xr_teleoperate/assets
+cp -r aaltonomous app/
+cp -r third_party/xr_teleoperate/assets/g1 app/third_party/xr_teleoperate/assets/
+
+# 2. Build & run the CPU-only v3 submission container (or pull docker.io/priyamb/aaltonomous-policy:v3)
 docker build -f docker/team.Dockerfile -t aaltonomous-policy:v3 .
 docker run --rm -p 8000:8000 aaltonomous-policy:v3
+
+# 3. Validate protocol & >= 27 Hz throughput without a simulator
 python -m aaltonomous.deploy.replay --synthetic 100 --policy ws://localhost:8000
+
+# 4. Full physics evaluation (requires Aalto University's challenge Isaac Sim container `aalto-sim:v1`)
 python -m aaltonomous.sim.evaluate --policy ws://localhost:8000 --task sort_fixed --trials 2
 ```
 

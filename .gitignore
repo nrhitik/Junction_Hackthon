@@ -226,3 +226,7 @@ data/
 out.jpg
 out.mp4
 *#
+
+# external G1 URDF assets (Track B) and Docker build staging context (Track C)
+third_party/
+/app/
