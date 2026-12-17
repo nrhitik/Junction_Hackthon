@@ -1,0 +1,2994 @@
+{
+  "dev_testdata_boxes": [
+    {
+      "file": "aaltonomous/brain/testdata/head_00000.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            282,
+            355,
+            74,
+            93
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            332,
+            268,
+            63,
+            81
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            393,
+            351,
+            73,
+            94
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            401,
+            267,
+            76,
+            88
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            500,
+            276,
+            79,
+            82
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            488,
+            372,
+            108,
+            108
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_01500.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            202,
+            80,
+            84,
+            93
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": true
+        },
+        {
+          "box": [
+            284,
+            342,
+            71,
+            90
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            375,
+            276,
+            91,
+            87
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            391,
+            358,
+            74,
+            86
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            497,
+            271,
+            79,
+            82
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            483,
+            370,
+            109,
+            110
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_02498.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            304,
+            392,
+            75,
+            88
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            308,
+            292,
+            80,
+            94
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            364,
+            343,
+            93,
+            84
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            399,
+            412,
+            77,
+            68
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            496,
+            275,
+            78,
+            83
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            481,
+            372,
+            110,
+            108
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_04093.jpg",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            301,
+            276,
+            80,
+            93
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            304,
+            394,
+            73,
+            86
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            364,
+            361,
+            91,
+            81
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            495,
+            289,
+            78,
+            70
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            479,
+            372,
+            110,
+            108
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            398,
+            412,
+            82,
+            68
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false,
+          "omitted_in_shapes_json": true
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_05760.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            252,
+            411,
+            70,
+            69
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            265,
+            293,
+            63,
+            81
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            320,
+            362,
+            66,
+            91
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            325,
+            266,
+            73,
+            84
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            416,
+            357,
+            87,
+            98
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            429,
+            273,
+            64,
+            85
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_06900.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            266,
+            201,
+            67,
+            76
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            321,
+            303,
+            60,
+            81
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            434,
+            311,
+            74,
+            77
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            446,
+            252,
+            84,
+            74
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            499,
+            314,
+            77,
+            86
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            553,
+            300,
+            74,
+            80
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false,
+          "omitted_in_shapes_json": true
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_08700.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            152,
+            138,
+            53,
+            32
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": true
+        },
+        {
+          "box": [
+            246,
+            199,
+            61,
+            84
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            328,
+            269,
+            59,
+            80
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            384,
+            342,
+            74,
+            86
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            412,
+            228,
+            75,
+            83
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            436,
+            293,
+            81,
+            82
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_09060.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            283,
+            208,
+            72,
+            71
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            287,
+            338,
+            65,
+            89
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            335,
+            272,
+            60,
+            80
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            388,
+            344,
+            76,
+            89
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            420,
+            232,
+            74,
+            82
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            441,
+            297,
+            86,
+            84
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_09300.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            275,
+            204,
+            74,
+            84
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            281,
+            339,
+            66,
+            86
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            357,
+            271,
+            80,
+            81
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            383,
+            341,
+            77,
+            91
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            415,
+            227,
+            73,
+            85
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            433,
+            293,
+            80,
+            84
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_09840.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            244,
+            396,
+            73,
+            84
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            290,
+            201,
+            71,
+            81
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            342,
+            337,
+            86,
+            102
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            373,
+            242,
+            59,
+            79
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            452,
+            342,
+            80,
+            93
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            453,
+            250,
+            90,
+            93
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_10505.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            285,
+            218,
+            61,
+            78
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            352,
+            186,
+            66,
+            80
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            392,
+            264,
+            68,
+            86
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            416,
+            195,
+            68,
+            79
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            461,
+            165,
+            58,
+            71
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            451,
+            231,
+            98,
+            85
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/head_11640.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            296,
+            217,
+            67,
+            80
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            326,
+            278,
+            67,
+            88
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            386,
+            195,
+            78,
+            90
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            393,
+            291,
+            67,
+            86
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            460,
+            180,
+            74,
+            78
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            458,
+            256,
+            91,
+            89
+          ],
+          "shape": "cube",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/phone_table.jpg",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            119,
+            179,
+            60,
+            62
+          ],
+          "shape": "prism",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            141,
+            103,
+            55,
+            58
+          ],
+          "shape": "cylinder",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            185,
+            214,
+            59,
+            54
+          ],
+          "shape": "cube",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        },
+        {
+          "box": [
+            222,
+            79,
+            49,
+            44
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            271,
+            117,
+            63,
+            70
+          ],
+          "shape": "cube",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            333,
+            169,
+            48,
+            60
+          ],
+          "shape": "cylinder",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            350,
+            79,
+            44,
+            55
+          ],
+          "shape": "prism",
+          "camera_color": "orange",
+          "physical_color": "red",
+          "in_hand": false
+        },
+        {
+          "box": [
+            386,
+            230,
+            68,
+            67
+          ],
+          "shape": "cylinder",
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "in_hand": false
+        },
+        {
+          "box": [
+            415,
+            112,
+            49,
+            57
+          ],
+          "shape": "prism",
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "in_hand": false
+        }
+      ]
+    }
+  ],
+  "heldout_frames": [
+    {
+      "file": "aaltonomous/brain/testdata/drop2_00100.jpg",
+      "split": "heldout_drop2_testdata",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            240,
+            334,
+            75,
+            93
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            285,
+            239,
+            75,
+            84
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        },
+        {
+          "box": [
+            366,
+            187,
+            82,
+            92
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            404,
+            357,
+            79,
+            88
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            472,
+            308,
+            95,
+            88
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/drop2_03100.jpg",
+      "split": "heldout_drop2_testdata",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            199,
+            334,
+            83,
+            91
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        },
+        {
+          "box": [
+            301,
+            261,
+            94,
+            86
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            318,
+            387,
+            73,
+            82
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/drop2_05500.jpg",
+      "split": "heldout_drop2_testdata",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            144,
+            236,
+            75,
+            74
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            185,
+            265,
+            74,
+            87
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            207,
+            204,
+            72,
+            58
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            271,
+            267,
+            63,
+            82
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            423,
+            384,
+            72,
+            82
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/drop2_07900.jpg",
+      "split": "heldout_drop2_testdata",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            381,
+            328,
+            90,
+            85
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            407,
+            168,
+            71,
+            76
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            429,
+            223,
+            76,
+            73
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            545,
+            198,
+            58,
+            42
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/drop2_10900.jpg",
+      "split": "heldout_drop2_testdata",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            378,
+            400,
+            93,
+            80
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            392,
+            343,
+            66,
+            65
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            453,
+            385,
+            88,
+            92
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            497,
+            298,
+            43,
+            53
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "aaltonomous/brain/testdata/drop2_13300.jpg",
+      "split": "heldout_drop2_testdata",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            310,
+            278,
+            87,
+            98
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": true
+        },
+        {
+          "box": [
+            368,
+            442,
+            72,
+            38
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            418,
+            344,
+            64,
+            74
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            442,
+            436,
+            90,
+            44
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            510,
+            298,
+            54,
+            66
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_00700.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            240,
+            336,
+            78,
+            90
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            288,
+            238,
+            76,
+            84
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        },
+        {
+          "box": [
+            364,
+            168,
+            78,
+            64
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            410,
+            360,
+            92,
+            110
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_01600.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            240,
+            332,
+            84,
+            96
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            284,
+            238,
+            74,
+            86
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        },
+        {
+          "box": [
+            322,
+            172,
+            78,
+            90
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            438,
+            110,
+            58,
+            70
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": true
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_02200.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            130,
+            336,
+            86,
+            96
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            262,
+            210,
+            76,
+            80
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        },
+        {
+          "box": [
+            348,
+            156,
+            72,
+            80
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            457,
+            352,
+            83,
+            54
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_04100.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            192,
+            240,
+            58,
+            58
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            206,
+            300,
+            88,
+            102
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            304,
+            252,
+            76,
+            88
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            370,
+            350,
+            92,
+            98
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_04800.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            240,
+            450,
+            74,
+            30
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            264,
+            288,
+            64,
+            80
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            322,
+            232,
+            82,
+            98
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_06300.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            170,
+            162,
+            72,
+            87
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            176,
+            457,
+            74,
+            23
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            492,
+            412,
+            80,
+            68
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_07100.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            270,
+            412,
+            68,
+            68
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            408,
+            164,
+            70,
+            74
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            430,
+            218,
+            76,
+            80
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            544,
+            194,
+            58,
+            46
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_08800.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            252,
+            278,
+            84,
+            94
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            410,
+            168,
+            72,
+            82
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            452,
+            216,
+            86,
+            84
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            544,
+            200,
+            62,
+            72
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_09700.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            230,
+            170,
+            58,
+            72
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            410,
+            170,
+            72,
+            82
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            408,
+            420,
+            98,
+            60
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            452,
+            216,
+            86,
+            84
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            546,
+            202,
+            60,
+            74
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_11800.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            278,
+            262,
+            80,
+            94
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            366,
+            444,
+            68,
+            36
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            428,
+            366,
+            62,
+            62
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            452,
+            416,
+            108,
+            64
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            508,
+            298,
+            64,
+            76
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_12500.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            362,
+            278,
+            82,
+            96
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            368,
+            446,
+            68,
+            34
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            432,
+            372,
+            62,
+            56
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            454,
+            416,
+            108,
+            64
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            512,
+            300,
+            66,
+            78
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/drop2_h_14100.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            372,
+            446,
+            66,
+            34
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            414,
+            326,
+            82,
+            84
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            454,
+            418,
+            108,
+            62
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            516,
+            306,
+            56,
+            74
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "prism",
+          "in_hand": false
+        },
+        {
+          "box": [
+            420,
+            0,
+            98,
+            56
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": true
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/head_h_01297.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            240,
+            254,
+            72,
+            94
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            286,
+            344,
+            68,
+            88
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            376,
+            278,
+            90,
+            86
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            392,
+            359,
+            74,
+            85
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            498,
+            270,
+            78,
+            86
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            482,
+            370,
+            110,
+            110
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/head_h_02184.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            304,
+            312,
+            58,
+            44
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            304,
+            394,
+            74,
+            86
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            364,
+            344,
+            92,
+            82
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            398,
+            413,
+            76,
+            67
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            496,
+            276,
+            76,
+            82
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            480,
+            372,
+            110,
+            108
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/head_h_03319.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            304,
+            394,
+            74,
+            86
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            324,
+            306,
+            44,
+            42
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            364,
+            360,
+            92,
+            82
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            392,
+            410,
+            88,
+            70
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            496,
+            274,
+            78,
+            84
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            480,
+            372,
+            110,
+            108
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/head_h_04238.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            232,
+            164,
+            84,
+            60
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": true
+        },
+        {
+          "box": [
+            308,
+            394,
+            72,
+            86
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            368,
+            362,
+            90,
+            80
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            396,
+            408,
+            86,
+            72
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            498,
+            284,
+            78,
+            74
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            482,
+            374,
+            110,
+            106
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/head_h_05052.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            288,
+            334,
+            62,
+            67
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            308,
+            396,
+            72,
+            84
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            368,
+            362,
+            89,
+            82
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            395,
+            408,
+            87,
+            72
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            496,
+            282,
+            76,
+            80
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            480,
+            376,
+            110,
+            104
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/head_h_06345.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "hard",
+      "objects": [
+        {
+          "box": [
+            220,
+            226,
+            58,
+            78
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            294,
+            290,
+            60,
+            81
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            366,
+            290,
+            70,
+            80
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            392,
+            244,
+            76,
+            67
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            426,
+            303,
+            76,
+            87
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            473,
+            284,
+            73,
+            78
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/head_h_08384.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            220,
+            278,
+            60,
+            68
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            246,
+            208,
+            62,
+            34
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            328,
+            270,
+            60,
+            82
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            382,
+            342,
+            76,
+            90
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            412,
+            230,
+            76,
+            84
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            434,
+            294,
+            84,
+            84
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/heldout_frames/head_h_10277.jpg",
+      "split": "heldout_video_sampled",
+      "difficulty": "clean",
+      "objects": [
+        {
+          "box": [
+            198,
+            144,
+            98,
+            94
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cylinder",
+          "in_hand": true
+        },
+        {
+          "box": [
+            334,
+            176,
+            68,
+            80
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            376,
+            254,
+            68,
+            86
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            400,
+            184,
+            68,
+            79
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        },
+        {
+          "box": [
+            444,
+            154,
+            56,
+            70
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        },
+        {
+          "box": [
+            436,
+            220,
+            98,
+            84
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    }
+  ],
+  "ood_closeup_venue": [
+    {
+      "file": "benchmarks/venue_media/closeup_01.jpg",
+      "objects": [
+        {
+          "box": [
+            120,
+            45,
+            390,
+            485
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_02.jpg",
+      "objects": [
+        {
+          "box": [
+            115,
+            95,
+            420,
+            515
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_03.jpg",
+      "objects": [
+        {
+          "box": [
+            95,
+            165,
+            450,
+            555
+          ],
+          "camera_color": "black",
+          "physical_color": "black",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_04.jpg",
+      "objects": [
+        {
+          "box": [
+            115,
+            225,
+            385,
+            415
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_05.jpg",
+      "objects": [
+        {
+          "box": [
+            140,
+            260,
+            315,
+            370
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_06.jpg",
+      "objects": [
+        {
+          "box": [
+            70,
+            210,
+            430,
+            440
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_07.jpg",
+      "objects": [
+        {
+          "box": [
+            175,
+            240,
+            360,
+            400
+          ],
+          "camera_color": "yellow",
+          "physical_color": "yellow",
+          "shape": "cylinder",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_08.jpg",
+      "objects": [
+        {
+          "box": [
+            105,
+            120,
+            420,
+            540
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_09.jpg",
+      "objects": [
+        {
+          "box": [
+            120,
+            220,
+            395,
+            445
+          ],
+          "camera_color": "blue",
+          "physical_color": "blue",
+          "shape": "prism",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_10.jpg",
+      "objects": [
+        {
+          "box": [
+            140,
+            265,
+            415,
+            425
+          ],
+          "camera_color": "orange",
+          "physical_color": "red",
+          "shape": "cylinder",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_11.jpg",
+      "objects": [
+        {
+          "box": [
+            85,
+            145,
+            480,
+            480
+          ],
+          "camera_color": "black",
+          "physical_color": "black",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_12.jpg",
+      "objects": [
+        {
+          "box": [
+            50,
+            175,
+            510,
+            515
+          ],
+          "camera_color": "black",
+          "physical_color": "black",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    },
+    {
+      "file": "benchmarks/venue_media/closeup_13.jpg",
+      "objects": [
+        {
+          "box": [
+            95,
+            185,
+            435,
+            505
+          ],
+          "camera_color": "black",
+          "physical_color": "black",
+          "shape": "cube",
+          "in_hand": false
+        }
+      ]
+    }
+  ],
+  "heldout_lids": [
+    {
+      "file": "benchmarks/venue_media/lid_01.jpg",
+      "has_lid": true,
+      "box": "left",
+      "visible_holes": [
+        "prism"
+      ],
+      "note": "wide slanted view, white lid in left box; front wall clips circle/square"
+    },
+    {
+      "file": "benchmarks/venue_media/lid_02.jpg",
+      "has_lid": true,
+      "box": "left",
+      "visible_holes": [
+        "prism"
+      ],
+      "note": "closer slanted view, white lid in left box"
+    },
+    {
+      "file": "benchmarks/venue_media/lid_03.jpg",
+      "has_lid": true,
+      "box": "center",
+      "visible_holes": [
+        "cube",
+        "cylinder",
+        "prism"
+      ],
+      "note": "top-down black lid rotated 180 deg"
+    },
+    {
+      "file": "benchmarks/venue_media/lid_04.jpg",
+      "has_lid": false,
+      "box": null,
+      "visible_holes": []
+    },
+    {
+      "file": "benchmarks/venue_media/lid_05.jpg",
+      "has_lid": false,
+      "box": null,
+      "visible_holes": []
+    }
+  ]
+}

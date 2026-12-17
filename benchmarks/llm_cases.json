@@ -1,0 +1,5262 @@
+{
+  "tier1_templates": [
+    {
+      "id": "T1_00",
+      "subtype": "template",
+      "text": "Put the red objects in the left bin, the yellow objects in the center bin and the blue objects in the right bin.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_01",
+      "subtype": "template",
+      "text": "Move yellow objects to the right bin, red objects to the center bin, and blue objects to the left bin.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_02",
+      "subtype": "template",
+      "text": "Move blue objects to the right bin, yellow objects to the center bin, and red objects to the left bin.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_03",
+      "subtype": "template",
+      "text": "Put the yellow objects in the center bin, the blue objects in the left bin and the red objects in the right bin.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_04",
+      "subtype": "template",
+      "text": "Place every blue object in the left bin. Red objects belong in the center bin, and yellow ones in the right bin.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_05",
+      "subtype": "template",
+      "text": "Use the center bin for red, the right bin for blue and the left bin for yellow objects.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_06",
+      "subtype": "template",
+      "text": "Drop the blue ones into the center bin, the yellow ones into the left bin, the red ones into the right bin.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_07",
+      "subtype": "template",
+      "text": "Move blue objects to the center bin, red objects to the right bin, and yellow objects to the left bin.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_08",
+      "subtype": "template",
+      "text": "The right bin is for red objects, the center bin for blue, the left bin for yellow.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_09",
+      "subtype": "template",
+      "text": "Drop the blue ones into the right bin, the red ones into the left bin, the yellow ones into the center bin.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_10",
+      "subtype": "template",
+      "text": "Move red objects to the center bin, yellow objects to the right bin, and blue objects to the left bin.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_11",
+      "subtype": "template",
+      "text": "Place every red object in the center bin. Yellow objects belong in the right bin, and blue ones in the left bin.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_12",
+      "subtype": "template",
+      "text": "Use the left bin for red, the center bin for blue and the right bin for yellow objects.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_13",
+      "subtype": "template",
+      "text": "Blue goes to the right bin, yellow to the center bin, red to the left bin.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_14",
+      "subtype": "template",
+      "text": "The left bin is for red objects, the center bin for yellow, the right bin for blue.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_15",
+      "subtype": "template",
+      "text": "Yellow goes to the left bin, red to the center bin, blue to the right bin.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_16",
+      "subtype": "template",
+      "text": "Place every yellow object in the center bin. Blue objects belong in the left bin, and red ones in the right bin.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_17",
+      "subtype": "template",
+      "text": "Use the center bin for yellow, the left bin for blue and the right bin for red objects.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_18",
+      "subtype": "template",
+      "text": "Sort the objects: red into center, yellow into right, blue into left.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_19",
+      "subtype": "template",
+      "text": "The center bin is for yellow objects, the left bin for red, the right bin for blue.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_20",
+      "subtype": "template",
+      "text": "Yellow goes to the center bin, red to the left bin, blue to the right bin.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_21",
+      "subtype": "template",
+      "text": "Red goes to the left bin, yellow to the right bin, blue to the center bin.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_22",
+      "subtype": "template",
+      "text": "The left bin is for blue objects, the right bin for red, the center bin for yellow.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T1_23",
+      "subtype": "template",
+      "text": "Drop the blue ones into the left bin, the red ones into the right bin, the yellow ones into the center bin.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    }
+  ],
+  "tier2_paraphrases": [
+    {
+      "id": "T2_00",
+      "subtype": "paraphrase",
+      "text": "Red goes in the middle, blue on the left, yellow on the right.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_01",
+      "subtype": "paraphrase",
+      "text": "left: yellow; middle: red; right: blue",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_02",
+      "subtype": "paraphrase",
+      "text": "Yellow -> right, red -> center, blue -> left",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_03",
+      "subtype": "paraphrase",
+      "text": "The bin on the far left is for blue things, the one on the far right for red, yellow in between.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_04",
+      "subtype": "respectively",
+      "text": "Red and blue go to the left and right bins respectively, yellow in the middle.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_05",
+      "subtype": "remaining_rest",
+      "text": "Put red in the right bin, yellow in the left bin and the rest in the middle.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_06",
+      "subtype": "remaining_rest",
+      "text": "Everything except the blue objects goes to the left bin; blue goes right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_07",
+      "subtype": "shades",
+      "text": "Could you sort these? Crimson pieces to the right, golden ones to the left, navy ones in the centre.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_08",
+      "subtype": "remaining_rest",
+      "text": "Into the left bin go the yellow objects; into the right bin the red ones; blue into the remaining bin.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_09",
+      "subtype": "paraphrase",
+      "text": "I want the yellow items in the bin on the right, while the red ones should be placed in the bin on the left, whereas blue belongs in the middle bin.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_10",
+      "subtype": "paraphrase",
+      "text": "Place reds centrally, blues leftward and yellows rightward.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_11",
+      "subtype": "paraphrase",
+      "text": "PUT THE RED OBJECTS IN THE LEFT BIN, THE YELLOW OBJECTS IN THE CENTER BIN AND THE BLUE OBJECTS IN THE RIGHT BIN.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_12",
+      "subtype": "shades",
+      "text": "Scarlet goes left, lemon goes in the center, and cobalt goes right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_13",
+      "subtype": "respectively",
+      "text": "Yellow, blue, and red belong in the right, center, and left boxes respectively.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_14",
+      "subtype": "remaining_rest",
+      "text": "Send blue to the center bin, red to the left bin, and all remaining items to the right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T2_15",
+      "subtype": "paraphrase",
+      "text": "L=blue, C=yellow, R=red",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    }
+  ],
+  "tier3_shapes_negations_stacked": [
+    {
+      "id": "T3_00",
+      "subtype": "shape_2tier",
+      "text": "Put cubes in the left bin, cylinders in the center bin, and prisms in the right bin.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "center",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "center",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "center",
+          "prism": "right"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_01",
+      "subtype": "shape_2tier",
+      "text": "Put red objects left, yellow in the middle, and blue right, except red cubes go in the center.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_02",
+      "subtype": "shape_2tier",
+      "text": "Everything goes to the right bin, except yellow cylinders go left.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "left",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_03",
+      "subtype": "shape_2tier",
+      "text": "Blue cubes go left, blue cylinders go center, and everything else goes right.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "center",
+          "prism": "right"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_04",
+      "subtype": "shape_2tier",
+      "text": "Put all triangles in the center bin; red goes left, blue goes right, and yellow goes right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "center"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "center"
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "center"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_05",
+      "subtype": "shape_2tier",
+      "text": "Red squares to the left, round yellow items to the center, and wedges to the right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": null,
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": "center",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": "right"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_06",
+      "subtype": "negation",
+      "text": "Leave yellow objects on the table; put red left and blue right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        }
+      },
+      "expect_issues": false,
+      "expect_negation_retry": true
+    },
+    {
+      "id": "T3_07",
+      "subtype": "negation",
+      "text": "Don't move the prisms; put cubes left and cylinders right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "right",
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "right",
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "right",
+          "prism": null
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_08",
+      "subtype": "negation",
+      "text": "Ignore the blue ones, put red in the center and yellow in the right bin.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false,
+      "expect_negation_retry": true
+    },
+    {
+      "id": "T3_09",
+      "subtype": "substring_probe",
+      "text": "Sort the blocks lying around the table: red left, yellow center, blue right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": false,
+      "probe_around_substring": true
+    },
+    {
+      "id": "T3_10",
+      "subtype": "stacked_exceptions",
+      "text": "Everything goes left, except red goes center, except red cubes and all prisms go right.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "center",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "right"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_11",
+      "subtype": "stacked_exceptions",
+      "text": "Put all objects in the right bin, except blue goes left, yellow cubes go center, and blue prisms go center.",
+      "expected": {
+        "red": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "center"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_12",
+      "subtype": "stacked_exceptions",
+      "text": "Red goes left, yellow center, blue right, except all prisms go left and yellow cubes go right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "center",
+          "prism": "left"
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "left"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_13",
+      "subtype": "stacked_exceptions",
+      "text": "Cubes go left, cylinders center, prisms right, except blue cubes go right and red prisms go left.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "center",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "center",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "center",
+          "prism": "right"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_14",
+      "subtype": "stacked_exceptions",
+      "text": "Put everything in the center bin, except red cubes and blue cylinders go left, and yellow prisms go right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "left",
+          "prism": "center"
+        }
+      },
+      "expect_issues": false
+    },
+    {
+      "id": "T3_15",
+      "subtype": "stacked_exceptions",
+      "text": "Sort into left for red, center for yellow, right for blue, but move red cylinders to right and blue cylinders to left.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "right",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "left",
+          "prism": "right"
+        }
+      },
+      "expect_issues": false
+    }
+  ],
+  "tier4_contradictions_oov": [
+    {
+      "id": "T4_00",
+      "subtype": "contradiction",
+      "text": "Red goes left. Red goes right. Yellow in the center, blue on the right.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_01",
+      "subtype": "contradiction",
+      "text": "Put blue cubes in the left bin and blue cubes in the center bin; yellow goes right, red goes left.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_02",
+      "subtype": "contradiction",
+      "text": "Cubes left, cubes right, cylinders center, prisms right.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": "center",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": "center",
+          "prism": "right"
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": "center",
+          "prism": "right"
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_03",
+      "subtype": "contradiction",
+      "text": "Yellow to the left, red to the center, blue to the right, and yellow to the right.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_04",
+      "subtype": "oov_bin",
+      "text": "Red goes in the top bin, yellow left, blue right.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_05",
+      "subtype": "oov_bin",
+      "text": "Red goes in the fourth bin, yellow in the middle, blue on the left.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_06",
+      "subtype": "oov_shape",
+      "text": "Put the spheres in the left bin, red in the center, yellow on the right and blue on the left.",
+      "expected": {
+        "red": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_07",
+      "subtype": "oov_shape",
+      "text": "Put pyramids in the right bin, red left, yellow center, blue right.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_08",
+      "subtype": "oov_color",
+      "text": "Striped objects go left, yellow in the center, blue on the right.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_09",
+      "subtype": "oov_color",
+      "text": "Turquoise blocks in the center, red left, yellow right, blue left.",
+      "expected": {
+        "red": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_10",
+      "subtype": "vague",
+      "text": "Tidy up the counter please.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_11",
+      "subtype": "vague",
+      "text": "Do something nice with the objects.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_12",
+      "subtype": "vague",
+      "text": "Sort them by size from smallest to largest.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    },
+    {
+      "id": "T4_13",
+      "subtype": "vague",
+      "text": "Put the heavy ones on the left.",
+      "expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "expect_issues": true
+    }
+  ],
+  "tier5_scene_grounding": [
+    {
+      "id": "T5_00",
+      "subtype": "hue_shift_yes",
+      "text": "Put the red objects in the left bin, the yellow objects in the center bin and the blue objects in the right bin.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "yes",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "autonomous_true_mapping": {
+        "orange": "left",
+        "yellow": "center",
+        "blue": "right"
+      }
+    },
+    {
+      "id": "T5_01",
+      "subtype": "hue_shift_yes",
+      "text": "Put red right, yellow left, and blue in the middle.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "Yes, go ahead.",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "autonomous_true_mapping": {
+        "orange": "right",
+        "yellow": "left",
+        "blue": "center"
+      }
+    },
+    {
+      "id": "T5_02",
+      "subtype": "hue_shift_yes",
+      "text": "Red in the center, yellow right, blue left.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "yep",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "autonomous_true_mapping": {
+        "orange": "center",
+        "yellow": "right",
+        "blue": "left"
+      }
+    },
+    {
+      "id": "T5_03",
+      "subtype": "hue_shift_yes",
+      "text": "Put green in the left bin, orange right, blue center.",
+      "seen": [
+        "yellow",
+        "orange",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "yes",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "autonomous_true_mapping": {
+        "yellow": "left",
+        "orange": "right",
+        "blue": "center"
+      }
+    },
+    {
+      "id": "T5_04",
+      "subtype": "hue_shift_yes",
+      "text": "Blue goes left, orange goes center, yellow goes right.",
+      "seen": [
+        "purple",
+        "orange",
+        "yellow"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "okay",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "purple": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "autonomous_true_mapping": {
+        "purple": "left",
+        "orange": "center",
+        "yellow": "right"
+      }
+    },
+    {
+      "id": "T5_05",
+      "subtype": "hue_shift_no_stays",
+      "text": "Put the red objects in the left bin, the yellow objects in the center bin and the blue objects in the right bin.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "no",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      }
+    },
+    {
+      "id": "T5_06",
+      "subtype": "hue_shift_no_stays",
+      "text": "Green left, yellow center, blue right.",
+      "seen": [
+        "yellow",
+        "blue",
+        "cyan"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "nope",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      }
+    },
+    {
+      "id": "T5_07",
+      "subtype": "hue_shift_no_fallback_rest",
+      "text": "Put the green in left, and put the rest in center.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "yellow": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "no",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      }
+    },
+    {
+      "id": "T5_08",
+      "subtype": "hue_shift_no_fallback_rest",
+      "text": "Red goes left, everything else goes right.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "no",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      }
+    },
+    {
+      "id": "T5_09",
+      "subtype": "explicit_correction",
+      "text": "Put the red objects in the left bin, the yellow objects in the center bin and the blue objects in the right bin.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "Put the orange ones in the right bin.",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      }
+    },
+    {
+      "id": "T5_10",
+      "subtype": "explicit_correction",
+      "text": "Red left, yellow center, blue right.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "Treat orange as red, please.",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      }
+    },
+    {
+      "id": "T5_11",
+      "subtype": "explicit_correction",
+      "text": "Blue left, yellow center.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": "Put orange in the left bin.",
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      }
+    },
+    {
+      "id": "T5_12",
+      "subtype": "exact_camera_match",
+      "text": "Orange ones go left, yellow in the middle, everything else on the right.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": false,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": null,
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "autonomous_true_mapping": {
+        "orange": "left",
+        "yellow": "center",
+        "blue": "right"
+      }
+    },
+    {
+      "id": "T5_13",
+      "subtype": "uninstructed_extra_color",
+      "text": "Orange left, yellow center, blue right.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue",
+        "pink"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": null,
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "autonomous_true_mapping": {
+        "orange": "left",
+        "yellow": "center",
+        "blue": "right",
+        "pink": null
+      }
+    },
+    {
+      "id": "T5_14",
+      "subtype": "missing_no_neighbor",
+      "text": "Green objects go left, yellow center, blue right, orange left.",
+      "seen": [
+        "orange",
+        "yellow",
+        "blue"
+      ],
+      "expect_question": true,
+      "turn1_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "reply": null,
+      "turn2_expected": {
+        "red": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "orange": {
+          "cube": "left",
+          "cylinder": "left",
+          "prism": "left"
+        },
+        "yellow": {
+          "cube": "center",
+          "cylinder": "center",
+          "prism": "center"
+        },
+        "green": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "cyan": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "blue": {
+          "cube": "right",
+          "cylinder": "right",
+          "prism": "right"
+        },
+        "purple": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "pink": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "black": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        },
+        "white": {
+          "cube": null,
+          "cylinder": null,
+          "prism": null
+        }
+      },
+      "autonomous_true_mapping": {
+        "orange": "left",
+        "yellow": "center",
+        "blue": "right"
+      }
+    }
+  ]
+}

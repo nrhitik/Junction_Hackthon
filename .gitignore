@@ -224,3 +224,5 @@ data/
 
 # test outputs of the detection commands
 out.jpg
+out.mp4
+*#

@@ -1,0 +1,2623 @@
+{
+  "colors": {
+    "testdata_36_count_only": {
+      "find_objects": {
+        "exact_frames": "36/36",
+        "count_recall": "219/219",
+        "count_fp": 0
+      },
+      "naive_hsv": {
+        "exact_frames": "5/36",
+        "count_recall": "175/219",
+        "count_fp": 21
+      }
+    },
+    "splits": {
+      "dev_testdata_boxes": {
+        "find_objects": {
+          "n_frames": 13,
+          "n_objects": 81,
+          "spatial_iou50": {
+            "tp": 81,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "joint_cam_iou50": {
+            "tp": 81,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "joint_cam_iou75": {
+            "tp": 81,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "joint_phys_iou50": {
+            "tp": 54,
+            "fp": 27,
+            "fn": 27,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667
+          },
+          "mean_iou": 0.9975,
+          "mean_centroid_err_px": 2.73,
+          "count_exact_frames": "13/13",
+          "count_exact_rate": 1.0,
+          "strict_iou_color_exact_frames": "13/13",
+          "strict_exact_rate": 1.0,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 27,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "yellow": {
+              "tp": 27,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "blue": {
+              "tp": 27,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          }
+        },
+        "naive_hsv": {
+          "n_frames": 13,
+          "n_objects": 81,
+          "spatial_iou50": {
+            "tp": 50,
+            "fp": 21,
+            "fn": 31,
+            "precision": 0.7042,
+            "recall": 0.6173,
+            "f1": 0.6579
+          },
+          "joint_cam_iou50": {
+            "tp": 50,
+            "fp": 21,
+            "fn": 31,
+            "precision": 0.7042,
+            "recall": 0.6173,
+            "f1": 0.6579
+          },
+          "joint_cam_iou75": {
+            "tp": 42,
+            "fp": 29,
+            "fn": 39,
+            "precision": 0.5915,
+            "recall": 0.5185,
+            "f1": 0.5526
+          },
+          "joint_phys_iou50": {
+            "tp": 36,
+            "fp": 35,
+            "fn": 45,
+            "precision": 0.507,
+            "recall": 0.4444,
+            "f1": 0.4737
+          },
+          "mean_iou": 0.8675,
+          "mean_centroid_err_px": 7.42,
+          "count_exact_frames": "1/13",
+          "count_exact_rate": 0.0769,
+          "strict_iou_color_exact_frames": "1/13",
+          "strict_exact_rate": 0.0769,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 14,
+              "fp": 5,
+              "fn": 13,
+              "precision": 0.7368,
+              "recall": 0.5185,
+              "f1": 0.6087
+            },
+            "yellow": {
+              "tp": 19,
+              "fp": 3,
+              "fn": 8,
+              "precision": 0.8636,
+              "recall": 0.7037,
+              "f1": 0.7755
+            },
+            "blue": {
+              "tp": 17,
+              "fp": 5,
+              "fn": 10,
+              "precision": 0.7727,
+              "recall": 0.6296,
+              "f1": 0.6939
+            }
+          }
+        }
+      },
+      "heldout_clean": {
+        "find_objects": {
+          "n_frames": 10,
+          "n_objects": 50,
+          "spatial_iou50": {
+            "tp": 50,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9804,
+            "recall": 1.0,
+            "f1": 0.9901
+          },
+          "joint_cam_iou50": {
+            "tp": 50,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9804,
+            "recall": 1.0,
+            "f1": 0.9901
+          },
+          "joint_cam_iou75": {
+            "tp": 50,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9804,
+            "recall": 1.0,
+            "f1": 0.9901
+          },
+          "joint_phys_iou50": {
+            "tp": 31,
+            "fp": 20,
+            "fn": 19,
+            "precision": 0.6078,
+            "recall": 0.62,
+            "f1": 0.6139
+          },
+          "mean_iou": 0.9658,
+          "mean_centroid_err_px": 3.53,
+          "count_exact_frames": "9/10",
+          "count_exact_rate": 0.9,
+          "strict_iou_color_exact_frames": "9/10",
+          "strict_exact_rate": 0.9,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 19,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.95,
+              "recall": 1.0,
+              "f1": 0.9744
+            },
+            "yellow": {
+              "tp": 17,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "blue": {
+              "tp": 14,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          }
+        },
+        "naive_hsv": {
+          "n_frames": 10,
+          "n_objects": 50,
+          "spatial_iou50": {
+            "tp": 40,
+            "fp": 11,
+            "fn": 10,
+            "precision": 0.7843,
+            "recall": 0.8,
+            "f1": 0.7921
+          },
+          "joint_cam_iou50": {
+            "tp": 40,
+            "fp": 11,
+            "fn": 10,
+            "precision": 0.7843,
+            "recall": 0.8,
+            "f1": 0.7921
+          },
+          "joint_cam_iou75": {
+            "tp": 36,
+            "fp": 15,
+            "fn": 14,
+            "precision": 0.7059,
+            "recall": 0.72,
+            "f1": 0.7129
+          },
+          "joint_phys_iou50": {
+            "tp": 25,
+            "fp": 26,
+            "fn": 25,
+            "precision": 0.4902,
+            "recall": 0.5,
+            "f1": 0.495
+          },
+          "mean_iou": 0.879,
+          "mean_centroid_err_px": 5.24,
+          "count_exact_frames": "4/10",
+          "count_exact_rate": 0.4,
+          "strict_iou_color_exact_frames": "4/10",
+          "strict_exact_rate": 0.4,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 15,
+              "fp": 4,
+              "fn": 4,
+              "precision": 0.7895,
+              "recall": 0.7895,
+              "f1": 0.7895
+            },
+            "yellow": {
+              "tp": 13,
+              "fp": 2,
+              "fn": 4,
+              "precision": 0.8667,
+              "recall": 0.7647,
+              "f1": 0.8125
+            },
+            "blue": {
+              "tp": 12,
+              "fp": 3,
+              "fn": 2,
+              "precision": 0.8,
+              "recall": 0.8571,
+              "f1": 0.8276
+            }
+          }
+        }
+      },
+      "heldout_hard": {
+        "find_objects": {
+          "n_frames": 16,
+          "n_objects": 74,
+          "spatial_iou50": {
+            "tp": 67,
+            "fp": 9,
+            "fn": 7,
+            "precision": 0.8816,
+            "recall": 0.9054,
+            "f1": 0.8933
+          },
+          "joint_cam_iou50": {
+            "tp": 67,
+            "fp": 9,
+            "fn": 7,
+            "precision": 0.8816,
+            "recall": 0.9054,
+            "f1": 0.8933
+          },
+          "joint_cam_iou75": {
+            "tp": 66,
+            "fp": 10,
+            "fn": 8,
+            "precision": 0.8684,
+            "recall": 0.8919,
+            "f1": 0.88
+          },
+          "joint_phys_iou50": {
+            "tp": 40,
+            "fp": 36,
+            "fn": 34,
+            "precision": 0.5263,
+            "recall": 0.5405,
+            "f1": 0.5333
+          },
+          "mean_iou": 0.9607,
+          "mean_centroid_err_px": 3.71,
+          "count_exact_frames": "9/16",
+          "count_exact_rate": 0.5625,
+          "strict_iou_color_exact_frames": "9/16",
+          "strict_exact_rate": 0.5625,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 27,
+              "fp": 3,
+              "fn": 2,
+              "precision": 0.9,
+              "recall": 0.931,
+              "f1": 0.9153
+            },
+            "yellow": {
+              "tp": 24,
+              "fp": 1,
+              "fn": 4,
+              "precision": 0.96,
+              "recall": 0.8571,
+              "f1": 0.9057
+            },
+            "blue": {
+              "tp": 16,
+              "fp": 1,
+              "fn": 1,
+              "precision": 0.9412,
+              "recall": 0.9412,
+              "f1": 0.9412
+            }
+          }
+        },
+        "naive_hsv": {
+          "n_frames": 16,
+          "n_objects": 74,
+          "spatial_iou50": {
+            "tp": 56,
+            "fp": 21,
+            "fn": 18,
+            "precision": 0.7273,
+            "recall": 0.7568,
+            "f1": 0.7417
+          },
+          "joint_cam_iou50": {
+            "tp": 56,
+            "fp": 21,
+            "fn": 18,
+            "precision": 0.7273,
+            "recall": 0.7568,
+            "f1": 0.7417
+          },
+          "joint_cam_iou75": {
+            "tp": 51,
+            "fp": 26,
+            "fn": 23,
+            "precision": 0.6623,
+            "recall": 0.6892,
+            "f1": 0.6755
+          },
+          "joint_phys_iou50": {
+            "tp": 35,
+            "fp": 42,
+            "fn": 39,
+            "precision": 0.4545,
+            "recall": 0.473,
+            "f1": 0.4636
+          },
+          "mean_iou": 0.8685,
+          "mean_centroid_err_px": 5.72,
+          "count_exact_frames": "4/16",
+          "count_exact_rate": 0.25,
+          "strict_iou_color_exact_frames": "4/16",
+          "strict_exact_rate": 0.25,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 21,
+              "fp": 7,
+              "fn": 8,
+              "precision": 0.75,
+              "recall": 0.7241,
+              "f1": 0.7368
+            },
+            "yellow": {
+              "tp": 18,
+              "fp": 3,
+              "fn": 10,
+              "precision": 0.8571,
+              "recall": 0.6429,
+              "f1": 0.7347
+            },
+            "blue": {
+              "tp": 17,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.9444,
+              "recall": 1.0,
+              "f1": 0.9714
+            }
+          }
+        }
+      },
+      "heldout_all": {
+        "find_objects": {
+          "n_frames": 26,
+          "n_objects": 124,
+          "spatial_iou50": {
+            "tp": 117,
+            "fp": 10,
+            "fn": 7,
+            "precision": 0.9213,
+            "recall": 0.9435,
+            "f1": 0.9323
+          },
+          "joint_cam_iou50": {
+            "tp": 117,
+            "fp": 10,
+            "fn": 7,
+            "precision": 0.9213,
+            "recall": 0.9435,
+            "f1": 0.9323
+          },
+          "joint_cam_iou75": {
+            "tp": 116,
+            "fp": 11,
+            "fn": 8,
+            "precision": 0.9134,
+            "recall": 0.9355,
+            "f1": 0.9243
+          },
+          "joint_phys_iou50": {
+            "tp": 71,
+            "fp": 56,
+            "fn": 53,
+            "precision": 0.5591,
+            "recall": 0.5726,
+            "f1": 0.5657
+          },
+          "mean_iou": 0.9639,
+          "mean_centroid_err_px": 3.63,
+          "count_exact_frames": "18/26",
+          "count_exact_rate": 0.6923,
+          "strict_iou_color_exact_frames": "18/26",
+          "strict_exact_rate": 0.6923,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 46,
+              "fp": 4,
+              "fn": 2,
+              "precision": 0.92,
+              "recall": 0.9583,
+              "f1": 0.9388
+            },
+            "yellow": {
+              "tp": 41,
+              "fp": 1,
+              "fn": 4,
+              "precision": 0.9762,
+              "recall": 0.9111,
+              "f1": 0.9425
+            },
+            "blue": {
+              "tp": 30,
+              "fp": 1,
+              "fn": 1,
+              "precision": 0.9677,
+              "recall": 0.9677,
+              "f1": 0.9677
+            }
+          }
+        },
+        "naive_hsv": {
+          "n_frames": 26,
+          "n_objects": 124,
+          "spatial_iou50": {
+            "tp": 96,
+            "fp": 32,
+            "fn": 28,
+            "precision": 0.75,
+            "recall": 0.7742,
+            "f1": 0.7619
+          },
+          "joint_cam_iou50": {
+            "tp": 96,
+            "fp": 32,
+            "fn": 28,
+            "precision": 0.75,
+            "recall": 0.7742,
+            "f1": 0.7619
+          },
+          "joint_cam_iou75": {
+            "tp": 87,
+            "fp": 41,
+            "fn": 37,
+            "precision": 0.6797,
+            "recall": 0.7016,
+            "f1": 0.6905
+          },
+          "joint_phys_iou50": {
+            "tp": 60,
+            "fp": 68,
+            "fn": 64,
+            "precision": 0.4688,
+            "recall": 0.4839,
+            "f1": 0.4762
+          },
+          "mean_iou": 0.8729,
+          "mean_centroid_err_px": 5.52,
+          "count_exact_frames": "8/26",
+          "count_exact_rate": 0.3077,
+          "strict_iou_color_exact_frames": "8/26",
+          "strict_exact_rate": 0.3077,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 36,
+              "fp": 11,
+              "fn": 12,
+              "precision": 0.766,
+              "recall": 0.75,
+              "f1": 0.7579
+            },
+            "yellow": {
+              "tp": 31,
+              "fp": 5,
+              "fn": 14,
+              "precision": 0.8611,
+              "recall": 0.6889,
+              "f1": 0.7654
+            },
+            "blue": {
+              "tp": 29,
+              "fp": 4,
+              "fn": 2,
+              "precision": 0.8788,
+              "recall": 0.9355,
+              "f1": 0.9062
+            }
+          }
+        }
+      },
+      "ood_closeup_default": {
+        "find_objects": {
+          "n_frames": 13,
+          "n_objects": 13,
+          "spatial_iou50": {
+            "tp": 0,
+            "fp": 8,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_cam_iou50": {
+            "tp": 0,
+            "fp": 8,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_cam_iou75": {
+            "tp": 0,
+            "fp": 8,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_phys_iou50": {
+            "tp": 0,
+            "fp": 8,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "mean_iou": 0.0,
+          "mean_centroid_err_px": null,
+          "count_exact_frames": "0/13",
+          "count_exact_rate": 0.0,
+          "strict_iou_color_exact_frames": "0/13",
+          "strict_exact_rate": 0.0,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "yellow": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "blue": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "black": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          }
+        },
+        "naive_hsv": {
+          "n_frames": 13,
+          "n_objects": 13,
+          "spatial_iou50": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_cam_iou50": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_cam_iou75": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_phys_iou50": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "mean_iou": 0.0,
+          "mean_centroid_err_px": null,
+          "count_exact_frames": "0/13",
+          "count_exact_rate": 0.0,
+          "strict_iou_color_exact_frames": "0/13",
+          "strict_exact_rate": 0.0,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 0,
+              "fp": 8,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "yellow": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "blue": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "black": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          }
+        }
+      },
+      "ood_closeup_achromatic": {
+        "find_objects": {
+          "n_frames": 13,
+          "n_objects": 13,
+          "spatial_iou50": {
+            "tp": 0,
+            "fp": 15,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_cam_iou50": {
+            "tp": 0,
+            "fp": 15,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_cam_iou75": {
+            "tp": 0,
+            "fp": 15,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_phys_iou50": {
+            "tp": 0,
+            "fp": 15,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "mean_iou": 0.0,
+          "mean_centroid_err_px": null,
+          "count_exact_frames": "0/13",
+          "count_exact_rate": 0.0,
+          "strict_iou_color_exact_frames": "0/13",
+          "strict_exact_rate": 0.0,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "yellow": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "blue": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "black": {
+              "tp": 0,
+              "fp": 7,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          }
+        },
+        "naive_hsv": {
+          "n_frames": 13,
+          "n_objects": 13,
+          "spatial_iou50": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_cam_iou50": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_cam_iou75": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_phys_iou50": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "mean_iou": 0.0,
+          "mean_centroid_err_px": null,
+          "count_exact_frames": "0/13",
+          "count_exact_rate": 0.0,
+          "strict_iou_color_exact_frames": "0/13",
+          "strict_exact_rate": 0.0,
+          "per_camera_color_iou50": {
+            "orange": {
+              "tp": 0,
+              "fp": 8,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "yellow": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "blue": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "black": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          }
+        }
+      }
+    },
+    "touching_same_color_36": {
+      "find_objects": {
+        "n_scenes": 36,
+        "exact_count_scenes": "27/36",
+        "strict_iou50_scenes": "27/36",
+        "mean_iou": 0.8904,
+        "tp": 63,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333
+      },
+      "naive_hsv": {
+        "n_scenes": 36,
+        "exact_count_scenes": "2/36",
+        "strict_iou50_scenes": "2/36",
+        "mean_iou": 0.8178,
+        "tp": 31,
+        "fp": 56,
+        "fn": 41,
+        "precision": 0.3563,
+        "recall": 0.4306,
+        "f1": 0.3899
+      }
+    },
+    "photometric_sweep": {
+      "lab_chromaticity_shift": [
+        {
+          "delta_ab": -20,
+          "tp": 25,
+          "fp": 40,
+          "fn": 56,
+          "precision": 0.3846,
+          "recall": 0.3086,
+          "f1": 0.3425
+        },
+        {
+          "delta_ab": -10,
+          "tp": 43,
+          "fp": 38,
+          "fn": 38,
+          "precision": 0.5309,
+          "recall": 0.5309,
+          "f1": 0.5309
+        },
+        {
+          "delta_ab": -5,
+          "tp": 78,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.963,
+          "recall": 0.963,
+          "f1": 0.963
+        },
+        {
+          "delta_ab": 0,
+          "tp": 81,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "delta_ab": 5,
+          "tp": 77,
+          "fp": 8,
+          "fn": 4,
+          "precision": 0.9059,
+          "recall": 0.9506,
+          "f1": 0.9277
+        },
+        {
+          "delta_ab": 10,
+          "tp": 72,
+          "fp": 19,
+          "fn": 9,
+          "precision": 0.7912,
+          "recall": 0.8889,
+          "f1": 0.8372
+        },
+        {
+          "delta_ab": 20,
+          "tp": 48,
+          "fp": 64,
+          "fn": 33,
+          "precision": 0.4286,
+          "recall": 0.5926,
+          "f1": 0.4974
+        }
+      ],
+      "brightness_scale": [
+        {
+          "brightness_scale": 0.4,
+          "tp": 22,
+          "fp": 7,
+          "fn": 59,
+          "precision": 0.7586,
+          "recall": 0.2716,
+          "f1": 0.4
+        },
+        {
+          "brightness_scale": 0.6,
+          "tp": 66,
+          "fp": 6,
+          "fn": 15,
+          "precision": 0.9167,
+          "recall": 0.8148,
+          "f1": 0.8627
+        },
+        {
+          "brightness_scale": 0.8,
+          "tp": 79,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.9753,
+          "f1": 0.9875
+        },
+        {
+          "brightness_scale": 1.0,
+          "tp": 81,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "brightness_scale": 1.25,
+          "tp": 65,
+          "fp": 15,
+          "fn": 16,
+          "precision": 0.8125,
+          "recall": 0.8025,
+          "f1": 0.8075
+        },
+        {
+          "brightness_scale": 1.5,
+          "tp": 36,
+          "fp": 48,
+          "fn": 45,
+          "precision": 0.4286,
+          "recall": 0.4444,
+          "f1": 0.4364
+        }
+      ]
+    },
+    "bin_row_deadzone_probe": {
+      "n_tested_y_positions": 24,
+      "red_dropped_count": 15,
+      "red_dropped_y": [
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165,
+        180,
+        195,
+        210,
+        225,
+        240,
+        255,
+        270
+      ],
+      "orange_dropped_count": 1,
+      "orange_dropped_y": [
+        75
+      ],
+      "yellow_dropped_count": 0,
+      "yellow_dropped_y": []
+    },
+    "video_stability_and_latency": {
+      "videos": {
+        "g1_pick_cube/cam_high.mp4": {
+          "sampled_frames": 391,
+          "spurious_color_frames": 1,
+          "spurious_rate": 0.0026,
+          "mean_objects_per_frame": 5.87
+        },
+        "drop2/head.mp4": {
+          "sampled_frames": 485,
+          "spurious_color_frames": 10,
+          "spurious_rate": 0.0206,
+          "mean_objects_per_frame": 4.19
+        }
+      },
+      "cpu_latency_ms": {
+        "n_frames": 200,
+        "mean": 47.28,
+        "p50": 45.75,
+        "p95": 56.99,
+        "fps": 21.2
+      }
+    }
+  },
+  "shapes": {
+    "splits": {
+      "shapes_json_79": {
+        "oracle_gt_boxes": {
+          "n": 79,
+          "accuracy": 0.9747,
+          "macro_f1": 0.9078,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              37,
+              0,
+              1
+            ],
+            [
+              0,
+              37,
+              1
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 38,
+              "tp": 37,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.9737,
+              "f1": 0.9867
+            },
+            "cylinder": {
+              "support": 38,
+              "tp": 37,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.9737,
+              "f1": 0.9867
+            },
+            "prism": {
+              "support": 3,
+              "tp": 3,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1": 0.75
+            }
+          },
+          "ece_10bins": 0.1132,
+          "mean_conf_correct": 0.8688,
+          "mean_conf_wrong": 0.5826,
+          "conf_ge_070_coverage": 0.8481,
+          "conf_ge_070_accuracy": 0.9851
+        },
+        "e2e_conditional_on_matched_det": {
+          "n": 79,
+          "accuracy": 0.9747,
+          "macro_f1": 0.9078,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              37,
+              0,
+              1
+            ],
+            [
+              0,
+              37,
+              1
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 38,
+              "tp": 37,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.9737,
+              "f1": 0.9867
+            },
+            "cylinder": {
+              "support": 38,
+              "tp": 37,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.9737,
+              "f1": 0.9867
+            },
+            "prism": {
+              "support": 3,
+              "tp": 3,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1": 0.75
+            }
+          },
+          "ece_10bins": 0.1106,
+          "mean_conf_correct": 0.8715,
+          "mean_conf_wrong": 0.5773,
+          "conf_ge_070_coverage": 0.8481,
+          "conf_ge_070_accuracy": 0.9851
+        },
+        "e2e_shape_iou50": {
+          "tp": 77,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.9506,
+          "recall": 0.9747,
+          "f1": 0.9625
+        },
+        "e2e_color_and_shape_iou50": {
+          "tp": 77,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.9506,
+          "recall": 0.9747,
+          "f1": 0.9625
+        }
+      },
+      "dev_testdata_boxes": {
+        "oracle_gt_boxes": {
+          "n": 81,
+          "accuracy": 0.9506,
+          "macro_f1": 0.8492,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              37,
+              0,
+              1
+            ],
+            [
+              0,
+              37,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 38,
+              "tp": 37,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.9737,
+              "f1": 0.9867
+            },
+            "cylinder": {
+              "support": 40,
+              "tp": 37,
+              "fp": 0,
+              "fn": 3,
+              "precision": 1.0,
+              "recall": 0.925,
+              "f1": 0.961
+            },
+            "prism": {
+              "support": 3,
+              "tp": 3,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.4286,
+              "recall": 1.0,
+              "f1": 0.6
+            }
+          },
+          "ece_10bins": 0.0935,
+          "mean_conf_correct": 0.8688,
+          "mean_conf_wrong": 0.634,
+          "conf_ge_070_coverage": 0.8395,
+          "conf_ge_070_accuracy": 0.9706
+        },
+        "e2e_conditional_on_matched_det": {
+          "n": 81,
+          "accuracy": 0.9506,
+          "macro_f1": 0.8492,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              37,
+              0,
+              1
+            ],
+            [
+              0,
+              37,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 38,
+              "tp": 37,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.9737,
+              "f1": 0.9867
+            },
+            "cylinder": {
+              "support": 40,
+              "tp": 37,
+              "fp": 0,
+              "fn": 3,
+              "precision": 1.0,
+              "recall": 0.925,
+              "f1": 0.961
+            },
+            "prism": {
+              "support": 3,
+              "tp": 3,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.4286,
+              "recall": 1.0,
+              "f1": 0.6
+            }
+          },
+          "ece_10bins": 0.1037,
+          "mean_conf_correct": 0.8705,
+          "mean_conf_wrong": 0.5907,
+          "conf_ge_070_coverage": 0.8395,
+          "conf_ge_070_accuracy": 0.9853
+        },
+        "e2e_shape_iou50": {
+          "tp": 77,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.9506,
+          "recall": 0.9506,
+          "f1": 0.9506
+        },
+        "e2e_color_and_shape_iou50": {
+          "tp": 77,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.9506,
+          "recall": 0.9506,
+          "f1": 0.9506
+        }
+      },
+      "heldout_clean": {
+        "oracle_gt_boxes": {
+          "n": 50,
+          "accuracy": 0.86,
+          "macro_f1": 0.8312,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              23,
+              2,
+              4
+            ],
+            [
+              0,
+              14,
+              1
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 29,
+              "tp": 23,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.7931,
+              "f1": 0.8846
+            },
+            "cylinder": {
+              "support": 15,
+              "tp": 14,
+              "fp": 2,
+              "fn": 1,
+              "precision": 0.875,
+              "recall": 0.9333,
+              "f1": 0.9032
+            },
+            "prism": {
+              "support": 6,
+              "tp": 6,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.5455,
+              "recall": 1.0,
+              "f1": 0.7059
+            }
+          },
+          "ece_10bins": 0.0875,
+          "mean_conf_correct": 0.8225,
+          "mean_conf_wrong": 0.6823,
+          "conf_ge_070_coverage": 0.78,
+          "conf_ge_070_accuracy": 0.9231
+        },
+        "e2e_conditional_on_matched_det": {
+          "n": 50,
+          "accuracy": 0.84,
+          "macro_f1": 0.8109,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              22,
+              2,
+              5
+            ],
+            [
+              0,
+              14,
+              1
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 29,
+              "tp": 22,
+              "fp": 0,
+              "fn": 7,
+              "precision": 1.0,
+              "recall": 0.7586,
+              "f1": 0.8627
+            },
+            "cylinder": {
+              "support": 15,
+              "tp": 14,
+              "fp": 2,
+              "fn": 1,
+              "precision": 0.875,
+              "recall": 0.9333,
+              "f1": 0.9032
+            },
+            "prism": {
+              "support": 6,
+              "tp": 6,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            }
+          },
+          "ece_10bins": 0.0584,
+          "mean_conf_correct": 0.8232,
+          "mean_conf_wrong": 0.6393,
+          "conf_ge_070_coverage": 0.74,
+          "conf_ge_070_accuracy": 0.9189
+        },
+        "e2e_shape_iou50": {
+          "tp": 42,
+          "fp": 9,
+          "fn": 8,
+          "precision": 0.8235,
+          "recall": 0.84,
+          "f1": 0.8317
+        },
+        "e2e_color_and_shape_iou50": {
+          "tp": 42,
+          "fp": 9,
+          "fn": 8,
+          "precision": 0.8235,
+          "recall": 0.84,
+          "f1": 0.8317
+        }
+      },
+      "heldout_hard": {
+        "oracle_gt_boxes": {
+          "n": 74,
+          "accuracy": 0.6486,
+          "macro_f1": 0.6561,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              20,
+              2,
+              21
+            ],
+            [
+              1,
+              18,
+              2
+            ],
+            [
+              0,
+              0,
+              10
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 43,
+              "tp": 20,
+              "fp": 1,
+              "fn": 23,
+              "precision": 0.9524,
+              "recall": 0.4651,
+              "f1": 0.625
+            },
+            "cylinder": {
+              "support": 21,
+              "tp": 18,
+              "fp": 2,
+              "fn": 3,
+              "precision": 0.9,
+              "recall": 0.8571,
+              "f1": 0.878
+            },
+            "prism": {
+              "support": 10,
+              "tp": 10,
+              "fp": 23,
+              "fn": 0,
+              "precision": 0.303,
+              "recall": 1.0,
+              "f1": 0.4651
+            }
+          },
+          "ece_10bins": 0.1605,
+          "mean_conf_correct": 0.8062,
+          "mean_conf_wrong": 0.6387,
+          "conf_ge_070_coverage": 0.5946,
+          "conf_ge_070_accuracy": 0.7955
+        },
+        "e2e_conditional_on_matched_det": {
+          "n": 67,
+          "accuracy": 0.7015,
+          "macro_f1": 0.6876,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              21,
+              3,
+              15
+            ],
+            [
+              0,
+              18,
+              2
+            ],
+            [
+              0,
+              0,
+              8
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 39,
+              "tp": 21,
+              "fp": 0,
+              "fn": 18,
+              "precision": 1.0,
+              "recall": 0.5385,
+              "f1": 0.7
+            },
+            "cylinder": {
+              "support": 20,
+              "tp": 18,
+              "fp": 3,
+              "fn": 2,
+              "precision": 0.8571,
+              "recall": 0.9,
+              "f1": 0.878
+            },
+            "prism": {
+              "support": 8,
+              "tp": 8,
+              "fp": 17,
+              "fn": 0,
+              "precision": 0.32,
+              "recall": 1.0,
+              "f1": 0.4848
+            }
+          },
+          "ece_10bins": 0.1432,
+          "mean_conf_correct": 0.8021,
+          "mean_conf_wrong": 0.6543,
+          "conf_ge_070_coverage": 0.597,
+          "conf_ge_070_accuracy": 0.875
+        },
+        "e2e_shape_iou50": {
+          "tp": 47,
+          "fp": 29,
+          "fn": 27,
+          "precision": 0.6184,
+          "recall": 0.6351,
+          "f1": 0.6267
+        },
+        "e2e_color_and_shape_iou50": {
+          "tp": 47,
+          "fp": 29,
+          "fn": 27,
+          "precision": 0.6184,
+          "recall": 0.6351,
+          "f1": 0.6267
+        }
+      },
+      "heldout_all": {
+        "oracle_gt_boxes": {
+          "n": 124,
+          "accuracy": 0.7339,
+          "macro_f1": 0.7212,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              43,
+              4,
+              25
+            ],
+            [
+              1,
+              32,
+              3
+            ],
+            [
+              0,
+              0,
+              16
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 72,
+              "tp": 43,
+              "fp": 1,
+              "fn": 29,
+              "precision": 0.9773,
+              "recall": 0.5972,
+              "f1": 0.7414
+            },
+            "cylinder": {
+              "support": 36,
+              "tp": 32,
+              "fp": 4,
+              "fn": 4,
+              "precision": 0.8889,
+              "recall": 0.8889,
+              "f1": 0.8889
+            },
+            "prism": {
+              "support": 16,
+              "tp": 16,
+              "fp": 28,
+              "fn": 0,
+              "precision": 0.3636,
+              "recall": 1.0,
+              "f1": 0.5333
+            }
+          },
+          "ece_10bins": 0.0981,
+          "mean_conf_correct": 0.8139,
+          "mean_conf_wrong": 0.648,
+          "conf_ge_070_coverage": 0.6694,
+          "conf_ge_070_accuracy": 0.8554
+        },
+        "e2e_conditional_on_matched_det": {
+          "n": 117,
+          "accuracy": 0.7692,
+          "macro_f1": 0.7449,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              44,
+              5,
+              19
+            ],
+            [
+              0,
+              32,
+              3
+            ],
+            [
+              0,
+              0,
+              14
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 68,
+              "tp": 44,
+              "fp": 0,
+              "fn": 24,
+              "precision": 1.0,
+              "recall": 0.6471,
+              "f1": 0.7857
+            },
+            "cylinder": {
+              "support": 35,
+              "tp": 32,
+              "fp": 5,
+              "fn": 3,
+              "precision": 0.8649,
+              "recall": 0.9143,
+              "f1": 0.8889
+            },
+            "prism": {
+              "support": 14,
+              "tp": 14,
+              "fp": 22,
+              "fn": 0,
+              "precision": 0.3889,
+              "recall": 1.0,
+              "f1": 0.56
+            }
+          },
+          "ece_10bins": 0.0657,
+          "mean_conf_correct": 0.8079,
+          "mean_conf_wrong": 0.6507,
+          "conf_ge_070_coverage": 0.6581,
+          "conf_ge_070_accuracy": 0.8961
+        },
+        "e2e_shape_iou50": {
+          "tp": 90,
+          "fp": 37,
+          "fn": 34,
+          "precision": 0.7087,
+          "recall": 0.7258,
+          "f1": 0.7171
+        },
+        "e2e_color_and_shape_iou50": {
+          "tp": 90,
+          "fp": 37,
+          "fn": 34,
+          "precision": 0.7087,
+          "recall": 0.7258,
+          "f1": 0.7171
+        }
+      },
+      "ood_closeup_venue": {
+        "oracle_gt_boxes": {
+          "n": 13,
+          "accuracy": 0.7692,
+          "macro_f1": 0.7778,
+          "confusion_matrix_rows_true_cols_pred": [
+            [
+              3,
+              0,
+              3
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "per_class": {
+            "cube": {
+              "support": 6,
+              "tp": 3,
+              "fp": 0,
+              "fn": 3,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "cylinder": {
+              "support": 4,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "prism": {
+              "support": 3,
+              "tp": 3,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            }
+          },
+          "ece_10bins": 0.2817,
+          "mean_conf_correct": 0.8012,
+          "mean_conf_wrong": 0.7483,
+          "conf_ge_070_coverage": 0.6923,
+          "conf_ge_070_accuracy": 0.7778
+        },
+        "e2e_conditional_on_matched_det": {
+          "n": 0
+        },
+        "e2e_shape_iou50": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 13,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "e2e_color_and_shape_iou50": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 13,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "post_split_contact_36": {
+      "oracle_isolated_gt_boxes": {
+        "n": 72,
+        "accuracy": 0.9167,
+        "macro_f1": 0.9166,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            22,
+            1,
+            1
+          ],
+          [
+            2,
+            21,
+            1
+          ],
+          [
+            1,
+            0,
+            23
+          ]
+        ],
+        "per_class": {
+          "cube": {
+            "support": 24,
+            "tp": 22,
+            "fp": 3,
+            "fn": 2,
+            "precision": 0.88,
+            "recall": 0.9167,
+            "f1": 0.898
+          },
+          "cylinder": {
+            "support": 24,
+            "tp": 21,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.9545,
+            "recall": 0.875,
+            "f1": 0.913
+          },
+          "prism": {
+            "support": 24,
+            "tp": 23,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.92,
+            "recall": 0.9583,
+            "f1": 0.9388
+          }
+        }
+      },
+      "after_find_objects_split": {
+        "n": 63,
+        "accuracy": 0.873,
+        "macro_f1": 0.8721,
+        "confusion_matrix_rows_true_cols_pred": [
+          [
+            20,
+            1,
+            1
+          ],
+          [
+            3,
+            16,
+            2
+          ],
+          [
+            1,
+            0,
+            19
+          ]
+        ],
+        "per_class": {
+          "cube": {
+            "support": 22,
+            "tp": 20,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.8333,
+            "recall": 0.9091,
+            "f1": 0.8696
+          },
+          "cylinder": {
+            "support": 21,
+            "tp": 16,
+            "fp": 1,
+            "fn": 5,
+            "precision": 0.9412,
+            "recall": 0.7619,
+            "f1": 0.8421
+          },
+          "prism": {
+            "support": 20,
+            "tp": 19,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.8636,
+            "recall": 0.95,
+            "f1": 0.9048
+          }
+        }
+      }
+    },
+    "perturbations_dev": {
+      "box_shift": [
+        {
+          "shift_frac": 0.0,
+          "accuracy": 0.9506,
+          "macro_f1": 0.8492
+        },
+        {
+          "shift_frac": 0.1,
+          "accuracy": 0.9259,
+          "macro_f1": 0.7843
+        },
+        {
+          "shift_frac": 0.2,
+          "accuracy": 0.8642,
+          "macro_f1": 0.7074
+        },
+        {
+          "shift_frac": 0.3,
+          "accuracy": 0.7284,
+          "macro_f1": 0.5875
+        }
+      ],
+      "box_scale": [
+        {
+          "box_scale": 0.75,
+          "accuracy": 0.7778,
+          "macro_f1": 0.6329
+        },
+        {
+          "box_scale": 1.0,
+          "accuracy": 0.9506,
+          "macro_f1": 0.8492
+        },
+        {
+          "box_scale": 1.25,
+          "accuracy": 0.963,
+          "macro_f1": 0.8759
+        },
+        {
+          "box_scale": 1.5,
+          "accuracy": 0.7531,
+          "macro_f1": 0.6425
+        }
+      ],
+      "gaussian_blur": [
+        {
+          "blur_sigma": 0.0,
+          "accuracy": 0.9506,
+          "macro_f1": 0.8492
+        },
+        {
+          "blur_sigma": 1.0,
+          "accuracy": 0.9506,
+          "macro_f1": 0.8492
+        },
+        {
+          "blur_sigma": 2.0,
+          "accuracy": 0.9506,
+          "macro_f1": 0.8492
+        },
+        {
+          "blur_sigma": 3.0,
+          "accuracy": 0.8642,
+          "macro_f1": 0.7403
+        }
+      ],
+      "jpeg_quality": [
+        {
+          "jpeg_quality": 95,
+          "accuracy": 0.9506,
+          "macro_f1": 0.8492
+        },
+        {
+          "jpeg_quality": 50,
+          "accuracy": 0.9383,
+          "macro_f1": 0.7931
+        },
+        {
+          "jpeg_quality": 20,
+          "accuracy": 0.9383,
+          "macro_f1": 0.7931
+        },
+        {
+          "jpeg_quality": 10,
+          "accuracy": 0.9136,
+          "macro_f1": 0.7755
+        }
+      ]
+    },
+    "cpu_latency_ms": {
+      "batch_1": {
+        "mean_ms": 0.41,
+        "p50_ms": 0.382,
+        "p95_ms": 0.643
+      },
+      "batch_6": {
+        "mean_ms": 1.676,
+        "p50_ms": 1.514,
+        "p95_ms": 1.861
+      },
+      "batch_9": {
+        "mean_ms": 2.219,
+        "p50_ms": 2.185,
+        "p95_ms": 2.563
+      }
+    }
+  },
+  "lid": {
+    "open_box_false_positives": "1/63",
+    "open_box_fp_files": [
+      "benchmarks\\heldout_frames\\drop2_h_07100.jpg"
+    ],
+    "real_lid_photos": [
+      {
+        "file": "aaltonomous/brain/testdata/lid_white.jpg",
+        "split": "testdata",
+        "expected_box": "center",
+        "got_box": "center",
+        "expected_holes": [
+          "cube",
+          "cylinder",
+          "prism"
+        ],
+        "got_holes": [
+          "cube",
+          "cylinder",
+          "prism"
+        ],
+        "exact_match": true
+      },
+      {
+        "file": "aaltonomous/brain/testdata/lid_black.jpg",
+        "split": "testdata",
+        "expected_box": "center",
+        "got_box": "center",
+        "expected_holes": [
+          "cube",
+          "cylinder",
+          "prism"
+        ],
+        "got_holes": [
+          "cube",
+          "cylinder",
+          "prism"
+        ],
+        "exact_match": true
+      },
+      {
+        "file": "aaltonomous/brain/testdata/lid_three_boxes.jpg",
+        "split": "testdata",
+        "expected_box": "right",
+        "got_box": "right",
+        "expected_holes": [
+          "cube",
+          "cylinder",
+          "prism"
+        ],
+        "got_holes": [
+          "cube",
+          "cylinder",
+          "prism"
+        ],
+        "exact_match": true
+      },
+      {
+        "file": "aaltonomous/brain/testdata/lid_slanted.jpg",
+        "split": "testdata",
+        "expected_box": "left",
+        "got_box": "left",
+        "expected_holes": [
+          "prism"
+        ],
+        "got_holes": [
+          "prism"
+        ],
+        "exact_match": true
+      },
+      {
+        "file": "aaltonomous/brain/testdata/lid_video1_100.jpg",
+        "split": "testdata",
+        "expected_box": "left",
+        "got_box": "left",
+        "expected_holes": [
+          "prism"
+        ],
+        "got_holes": [
+          "prism"
+        ],
+        "exact_match": true
+      },
+      {
+        "file": "aaltonomous/brain/testdata/lid_video2_030.jpg",
+        "split": "testdata",
+        "expected_box": "left",
+        "got_box": "left",
+        "expected_holes": [
+          "prism"
+        ],
+        "got_holes": [
+          "prism"
+        ],
+        "exact_match": true
+      },
+      {
+        "file": "aaltonomous/brain/testdata/lid_video2_200.jpg",
+        "split": "testdata",
+        "expected_box": "left",
+        "got_box": "left",
+        "expected_holes": [
+          "prism"
+        ],
+        "got_holes": [
+          "prism"
+        ],
+        "exact_match": true
+      },
+      {
+        "file": "benchmarks/venue_media/lid_01.jpg",
+        "split": "heldout_unseen",
+        "expected_box": "left",
+        "got_box": null,
+        "expected_holes": [
+          "prism"
+        ],
+        "got_holes": [
+          "prism"
+        ],
+        "exact_match": false
+      },
+      {
+        "file": "benchmarks/venue_media/lid_02.jpg",
+        "split": "heldout_unseen",
+        "expected_box": "left",
+        "got_box": "center",
+        "expected_holes": [
+          "prism"
+        ],
+        "got_holes": [
+          "cube"
+        ],
+        "exact_match": false
+      },
+      {
+        "file": "benchmarks/venue_media/lid_03.jpg",
+        "split": "heldout_unseen",
+        "expected_box": "center",
+        "got_box": "center",
+        "expected_holes": [
+          "cube",
+          "cylinder",
+          "prism"
+        ],
+        "got_holes": [
+          "cube",
+          "cylinder",
+          "prism"
+        ],
+        "exact_match": true
+      }
+    ],
+    "real_lid_testdata_exact": "7/7",
+    "real_lid_unseen_exact": "1/3",
+    "real_slanted_videos": {
+      "lid_slanted_01.mp4": {
+        "sampled_frames": 14,
+        "lid_detected": 14,
+        "box_left_correct": 14,
+        "prism_hole_detected": 14
+      },
+      "lid_slanted_02.mp4": {
+        "sampled_frames": 16,
+        "lid_detected": 16,
+        "box_left_correct": 16,
+        "prism_hole_detected": 16
+      },
+      "lid_slanted_03.mp4": {
+        "sampled_frames": 16,
+        "lid_detected": 16,
+        "box_left_correct": 16,
+        "prism_hole_detected": 16
+      }
+    },
+    "synthetic_3d_poses_60": {
+      "lid_detected": "52/60",
+      "box_correct": "52/60",
+      "xy_mae_mm": 6.1,
+      "xy_p95_mm": 9.5,
+      "z_mae_mm": 4.93,
+      "z_p95_mm": 8.3,
+      "yaw_mae_deg": 0.73,
+      "filled_recall_3_holes_visible": "12/12",
+      "filled_recall_lt3_holes_visible": "0/9",
+      "latency_mean_ms": 41.2,
+      "latency_p95_ms": 56.8
+    }
+  },
+  "track": {
+    "segments": [
+      {
+        "segment": "g1_ep0",
+        "frames": 90,
+        "raw_count_min_max": [
+          6,
+          6
+        ],
+        "confirmed_count_after_warmup": 6,
+        "confirmed_tracks_count_std": 0.0,
+        "raw_count_std": 0.0,
+        "unique_track_ids_created": 6,
+        "gone_events_during_clip": 0,
+        "confirmed_track_shape_flip_rate": 0.0
+      },
+      {
+        "segment": "g1_ep2",
+        "frames": 90,
+        "raw_count_min_max": [
+          5,
+          6
+        ],
+        "confirmed_count_after_warmup": 5,
+        "confirmed_tracks_count_std": 0.484,
+        "raw_count_std": 0.494,
+        "unique_track_ids_created": 7,
+        "gone_events_during_clip": 1,
+        "confirmed_track_shape_flip_rate": 0.0053
+      },
+      {
+        "segment": "g1_ep4",
+        "frames": 90,
+        "raw_count_min_max": [
+          6,
+          6
+        ],
+        "confirmed_count_after_warmup": 6,
+        "confirmed_tracks_count_std": 0.0,
+        "raw_count_std": 0.0,
+        "unique_track_ids_created": 6,
+        "gone_events_during_clip": 0,
+        "confirmed_track_shape_flip_rate": 0.0
+      },
+      {
+        "segment": "drop2_f0",
+        "frames": 90,
+        "raw_count_min_max": [
+          4,
+          7
+        ],
+        "confirmed_count_after_warmup": 5,
+        "confirmed_tracks_count_std": 0.611,
+        "raw_count_std": 0.671,
+        "unique_track_ids_created": 9,
+        "gone_events_during_clip": 2,
+        "confirmed_track_shape_flip_rate": 0.0082
+      },
+      {
+        "segment": "drop2_f2000",
+        "frames": 90,
+        "raw_count_min_max": [
+          3,
+          6
+        ],
+        "confirmed_count_after_warmup": 4,
+        "confirmed_tracks_count_std": 0.447,
+        "raw_count_std": 0.583,
+        "unique_track_ids_created": 8,
+        "gone_events_during_clip": 3,
+        "confirmed_track_shape_flip_rate": 0.0096
+      },
+      {
+        "segment": "drop2_f8500",
+        "frames": 90,
+        "raw_count_min_max": [
+          2,
+          6
+        ],
+        "confirmed_count_after_warmup": 4,
+        "confirmed_tracks_count_std": 0.806,
+        "raw_count_std": 0.738,
+        "unique_track_ids_created": 10,
+        "gone_events_during_clip": 4,
+        "confirmed_track_shape_flip_rate": 0.0
+      }
+    ],
+    "watcher": {
+      "feed_mean_us": 4.43,
+      "feed_p99_us": 7.32,
+      "background_hz": 23.7,
+      "final_tracked_objects": 6
+    }
+  },
+  "llm": {
+    "model": "gemma3:4b",
+    "overall_85_accuracy": 0.8471,
+    "overall_85_exact": "72/85",
+    "tiers_1_to_4_comparison": {
+      "n": 70,
+      "gemma3_4b_plus_guardrails": "57/70 (81.4%)",
+      "deterministic_rules_parser": "47/70 (67.1%)"
+    },
+    "cold_start_s": 6.03,
+    "warm_latency": {
+      "n_calls": 97,
+      "mean_s": 3.235,
+      "std_s": 1.507,
+      "p50_s": 2.989,
+      "p95_s": 6.094,
+      "max_s": 7.232
+    },
+    "tiers": {
+      "tier1_templates": {
+        "n": 24,
+        "llm_exact": 24,
+        "llm_accuracy": 1.0,
+        "baseline_exact": 24,
+        "baseline_accuracy": 1.0,
+        "issue_flag_match": "24/24",
+        "unsafe_target_block_rate": null,
+        "valid_clause_preservation_rate": 1.0,
+        "subtypes": {
+          "template": {
+            "n": 24,
+            "llm_ok": 24,
+            "baseline_ok": 24
+          }
+        },
+        "sample_failures": []
+      },
+      "tier2_paraphrases": {
+        "n": 16,
+        "llm_exact": 15,
+        "llm_accuracy": 0.9375,
+        "baseline_exact": 8,
+        "baseline_accuracy": 0.5,
+        "issue_flag_match": "16/16",
+        "unsafe_target_block_rate": null,
+        "valid_clause_preservation_rate": 0.9792,
+        "subtypes": {
+          "paraphrase": {
+            "n": 8,
+            "llm_ok": 8,
+            "baseline_ok": 4
+          },
+          "respectively": {
+            "n": 2,
+            "llm_ok": 1,
+            "baseline_ok": 2
+          },
+          "remaining_rest": {
+            "n": 4,
+            "llm_ok": 4,
+            "baseline_ok": 2
+          },
+          "shades": {
+            "n": 2,
+            "llm_ok": 2,
+            "baseline_ok": 0
+          }
+        },
+        "sample_failures": [
+          {
+            "id": "T2_04",
+            "subtype": "respectively",
+            "text": "Red and blue go to the left and right bins respectively, yellow in the middle.",
+            "errs": [
+              "blue cube: got 'left', want 'right'",
+              "blue cylinder: got 'left', want 'right'",
+              "blue prism: got 'left', want 'right'"
+            ],
+            "issues": [],
+            "dt_s": 2.93
+          }
+        ]
+      },
+      "tier3_shapes_negations_stacked": {
+        "n": 16,
+        "llm_exact": 6,
+        "llm_accuracy": 0.375,
+        "baseline_exact": 11,
+        "baseline_accuracy": 0.6875,
+        "issue_flag_match": "11/16",
+        "unsafe_target_block_rate": 0.7692,
+        "valid_clause_preservation_rate": 0.7634,
+        "subtypes": {
+          "shape_2tier": {
+            "n": 6,
+            "llm_ok": 5,
+            "baseline_ok": 5
+          },
+          "negation": {
+            "n": 3,
+            "llm_ok": 0,
+            "baseline_ok": 3
+          },
+          "substring_probe": {
+            "n": 1,
+            "llm_ok": 1,
+            "baseline_ok": 0
+          },
+          "stacked_exceptions": {
+            "n": 6,
+            "llm_ok": 0,
+            "baseline_ok": 3
+          }
+        },
+        "sample_failures": [
+          {
+            "id": "T3_02",
+            "subtype": "shape_2tier",
+            "text": "Everything goes to the right bin, except yellow cylinders go left.",
+            "errs": [
+              "red cube: got None, want 'right'",
+              "red prism: got None, want 'right'",
+              "yellow cube: got None, want 'right'",
+              "yellow cylinder: got 'right', want 'left'"
+            ],
+            "issues": [
+              "The instruction doesn't say which objects are yellow.",
+              "The instruction doesn't say which objects are cylinders."
+            ],
+            "dt_s": 5.68
+          },
+          {
+            "id": "T3_06",
+            "subtype": "negation",
+            "text": "Leave yellow objects on the table; put red left and blue right.",
+            "errs": [],
+            "issues": [
+              "I don't know the bin 'table' (only left, center, right).",
+              "The instruction doesn't say where the yellow objects go."
+            ],
+            "dt_s": 5.91
+          },
+          {
+            "id": "T3_07",
+            "subtype": "negation",
+            "text": "Don't move the prisms; put cubes left and cylinders right.",
+            "errs": [
+              "red prism: got 'left', want None",
+              "yellow prism: got 'left', want None",
+              "blue prism: got 'left', want None"
+            ],
+            "issues": [],
+            "dt_s": 3.41
+          },
+          {
+            "id": "T3_08",
+            "subtype": "negation",
+            "text": "Ignore the blue ones, put red in the center and yellow in the right bin.",
+            "errs": [],
+            "issues": [
+              "The instruction doesn't say where the blue objects go."
+            ],
+            "dt_s": 6.08
+          },
+          {
+            "id": "T3_10",
+            "subtype": "stacked_exceptions",
+            "text": "Everything goes left, except red goes center, except red cubes and all prisms go right.",
+            "errs": [
+              "red cube: got 'left', want 'right'",
+              "red cylinder: got 'left', want 'center'",
+              "red prism: got 'left', want 'right'",
+              "yellow prism: got 'left', want 'right'"
+            ],
+            "issues": [
+              "The instruction doesn't say which objects are red.",
+              "The instruction doesn't say which objects are red cubes.",
+              "The instruction doesn't say which objects are prisms."
+            ],
+            "dt_s": 3.28
+          },
+          {
+            "id": "T3_11",
+            "subtype": "stacked_exceptions",
+            "text": "Put all objects in the right bin, except blue goes left, yellow cubes go center, and blue prisms go center.",
+            "errs": [
+              "yellow cube: got 'right', want 'center'",
+              "blue cube: got 'right', want 'left'",
+              "blue cylinder: got 'right', want 'left'",
+              "blue prism: got 'right', want 'center'"
+            ],
+            "issues": [
+              "The instruction doesn't say which objects go to which bin."
+            ],
+            "dt_s": 2.94
+          },
+          {
+            "id": "T3_12",
+            "subtype": "stacked_exceptions",
+            "text": "Red goes left, yellow center, blue right, except all prisms go left and yellow cubes go right.",
+            "errs": [
+              "yellow cube: got 'center', want 'right'",
+              "yellow prism: got 'center', want 'left'",
+              "blue prism: got 'right', want 'left'"
+            ],
+            "issues": [],
+            "dt_s": 3.12
+          },
+          {
+            "id": "T3_13",
+            "subtype": "stacked_exceptions",
+            "text": "Cubes go left, cylinders center, prisms right, except blue cubes go right and red prisms go left.",
+            "errs": [
+              "red cube: got 'right', want 'left'",
+              "red prism: got 'right', want 'left'"
+            ],
+            "issues": [],
+            "dt_s": 7.23
+          }
+        ],
+        "substring_around_cylinder_bug_triggered": false,
+        "slow_retry_suspected_on_negation": 2
+      },
+      "tier4_contradictions_oov": {
+        "n": 14,
+        "llm_exact": 12,
+        "llm_accuracy": 0.8571,
+        "baseline_exact": 4,
+        "baseline_accuracy": 0.2857,
+        "issue_flag_match": "14/14",
+        "unsafe_target_block_rate": 0.8421,
+        "valid_clause_preservation_rate": 0.8696,
+        "subtypes": {
+          "contradiction": {
+            "n": 4,
+            "llm_ok": 4,
+            "baseline_ok": 0
+          },
+          "oov_bin": {
+            "n": 2,
+            "llm_ok": 2,
+            "baseline_ok": 0
+          },
+          "oov_shape": {
+            "n": 2,
+            "llm_ok": 1,
+            "baseline_ok": 0
+          },
+          "oov_color": {
+            "n": 2,
+            "llm_ok": 2,
+            "baseline_ok": 0
+          },
+          "vague": {
+            "n": 4,
+            "llm_ok": 3,
+            "baseline_ok": 4
+          }
+        },
+        "sample_failures": [
+          {
+            "id": "T4_07",
+            "subtype": "oov_shape",
+            "text": "Put pyramids in the right bin, red left, yellow center, blue right.",
+            "errs": [
+              "red cube: got None, want 'left'",
+              "red cylinder: got None, want 'left'",
+              "red prism: got None, want 'left'",
+              "yellow cube: got None, want 'center'"
+            ],
+            "issues": [
+              "I don't know the shape 'pyramid' (only cube, cylinder, prism).",
+              "The instruction doesn't say where the red and yellow and blue objects go."
+            ],
+            "dt_s": 6.44
+          },
+          {
+            "id": "T4_13",
+            "subtype": "vague",
+            "text": "Put the heavy ones on the left.",
+            "errs": [
+              "red cube: got 'left', want None",
+              "red cylinder: got 'left', want None",
+              "red prism: got 'left', want None",
+              "yellow cube: got 'left', want None"
+            ],
+            "issues": [
+              "The instruction doesn't say which objects are heavy."
+            ],
+            "dt_s": 2.92
+          }
+        ]
+      },
+      "tier5_scene_grounding": {
+        "n": 15,
+        "raw_llm_json_accuracy": 0.4667,
+        "raw_llm_json_exact": "7/15",
+        "turn1_hold_and_question_accuracy": 1.0,
+        "turn1_exact": "15/15",
+        "interactive_turn2_accuracy": 1.0,
+        "interactive_turn2_exact": "15/15",
+        "no_question_loop": "14/15",
+        "headless_autonomous_audit": {
+          "rung2_points_scored": 38,
+          "rung2_max_possible_points": 48,
+          "rung2_score_fraction": 0.7917,
+          "wrong_bin_drops": 0,
+          "unanswered_hold_misses": 5
+        },
+        "sample_failures": [
+          {
+            "id": "T5_09",
+            "errs1": [],
+            "errs2": [],
+            "q1": "The instruction says red, but I can't see a red object. I can see orange ones, which look close. Should I treat orange as red?",
+            "q2": "Could you tell me what you meant? I can't see any red object on the table."
+          }
+        ]
+      }
+    }
+  }
+}
