@@ -1,10 +1,10 @@
-# Humanoid Perception & Local LLM Instruction Grounding (`aaltonomous.brain`)
+# Aaltonomous Humanoid — Perception, Local LLM Grounding & Classical Robot Policy
 
 **2nd Place — Aalto University Humanoid Robot Challenge, Junction 2026 Hackathon**
 
-This repository contains the **`aaltonomous/brain/`** perception and local language-grounding stack built for a **Unitree G1** humanoid robot sorting tabletop objects (`cube`, `cylinder`, `prism`) into bins (`left`, `center`, `right`), including bins fitted with shape-sorter cutout lids, along with a reproducible benchmark suite in [`benchmarks/`](benchmarks/).
+This repository (`main`) unifies the entire **team whynot** codebase for the **Unitree G1 + Dex3** humanoid sorting challenge (`cube`, `cylinder`, `prism` into `left`, `center`, `right` bins, including shape-sorter cutout lids): both the **`aaltonomous/brain/`** perception and local LLM instruction-grounding stack (with reproducible [`benchmarks/`](benchmarks/)) and the full CPU-only Docker submission policy (**`aaltonomous/baselines/classical/`**, `docker.io/priyamb/aaltonomous-policy:v3`, digest `sha256:f4e9f112325342e5a865a28194d0a02290bb0a18de7a8c0406591dc80c4f60bb`).
 
-> **Scope & team split (`main` vs. `main-source-code`):** In our four-person Junction 2026 team, `aaltonomous/brain/` covers **local LLM instruction parsing, camera-scene verification & clarification, RGB tabletop colour/instance segmentation, synthetic-to-real 3D shape classification (`shapes.onnx`), and shape-sorter lid/hole localization**. The [`main-source-code`](https://github.com/nrhitik/Junction_Hackthon/tree/main-source-code) branch holds the complete CPU-only Docker submission (`docker.io/priyamb/aaltonomous-policy:v3`) built by teammates: in the final robot container, **`colors.find_objects`, `shapes.onnx`, and `lid.find_lid` shipped fused with 3D RGB-D geometry**, while the container switched from `gemma3:4b` + interactive `ask.py` clarification to a deterministic zero-latency regex parser (`rules_parser.py`) to guarantee headless execution under the 30 Hz sim/real-robot constraints.
+> **Architecture & team split:** Within our four-person Junction 2026 team, **`aaltonomous/brain/`** implements **local LLM (`gemma3:4b`) instruction parsing, camera-scene verification & clarification, RGB tabletop colour/instance segmentation, synthetic-to-real 3D shape classification (`shapes.onnx`), and shape-sorter lid/hole localization**. In the final submission container (`docker/team.Dockerfile`), teammates integrated **`colors.find_objects`, `shapes.onnx`, and `lid.find_lid` fused with 3D RGB-D geometry**, Pinocchio IK (`planner.py`, `kinematics.py`), URDF convex-hull self-collision checks (`team_safety.py`), and closed-loop pick/place feedback (`policy.py`), while switching instruction parsing to a deterministic zero-latency regex parser (`rules_parser.py`) to guarantee headless execution under the 30 Hz sim/real-robot constraints.
 
 ---
 
@@ -43,6 +43,9 @@ Full module-by-module notes and CLI usage are in [`aaltonomous/brain/README.md`]
 | [`aaltonomous/brain/render.py`](aaltonomous/brain/render.py), [`shapes.py`](aaltonomous/brain/shapes.py) | Synthetic 3D STL training renderer & 945 KB `shapes.onnx` classifier (`cv2.dnn`, no PyTorch at runtime) |
 | [`aaltonomous/brain/lid.py`](aaltonomous/brain/lid.py), [`drop.py`](aaltonomous/brain/drop.py) | Slant-rectified shape-sorter lid & cutout hole detector (`cube` / `cylinder` / `prism`) and 3D drop poses |
 | [`aaltonomous/brain/track.py`](aaltonomous/brain/track.py), [`locate.py`](aaltonomous/brain/locate.py) | Background object tracker (`Watcher`) and 3D pelvis-frame localization |
+| [`aaltonomous/baselines/classical/`](aaltonomous/baselines/classical/) | Full submission policy: RGB-D perception fusion, Pinocchio IK planner & kinematics, URDF self-collision `team_safety.py`, `rules_parser.py`, `policy_server.py` |
+| [`aaltonomous/interface/`](aaltonomous/interface/), [`scene/`](aaltonomous/scene/), [`deploy/`](aaltonomous/deploy/) | Frozen `AaltoEnv` robot/sim interface, safety filter, scene geometry/scoring, and WebSocket replay/eval harness |
+| [`docker/team.Dockerfile`](docker/team.Dockerfile) & [`tools/`](tools/) | Submission container build (`aaltonomous-policy:v3`; requires external `third_party/xr_teleoperate/assets/g1/` URDF + meshes in build context) and sim/real diagnostic & IL scripts (`task2_live.py`, etc.) |
 | [`benchmarks/`](benchmarks/) | Reproducible evaluation scripts ([`run_all.py`](benchmarks/run_all.py)), baselines, verified GT ([`ground_truth.json`](benchmarks/ground_truth.json), [`llm_cases.json`](benchmarks/llm_cases.json)), and [`results.json`](benchmarks/results.json) |
 
 ---
@@ -135,6 +138,12 @@ python -m venv .venv
 
 # 5. Interactive terminal chat (supports `image <path>` to ground instructions against a camera frame)
 .venv\Scripts\python -m aaltonomous.brain.chat
+
+# 6. Submission Docker image & simulator evaluation (build context = repo root with app/ layout)
+docker build -f docker/team.Dockerfile -t aaltonomous-policy:v3 .
+docker run --rm -p 8000:8000 aaltonomous-policy:v3
+python -m aaltonomous.deploy.replay --synthetic 100 --policy ws://localhost:8000
+python -m aaltonomous.sim.evaluate --policy ws://localhost:8000 --task sort_fixed --trials 2
 ```
 
 ## License
